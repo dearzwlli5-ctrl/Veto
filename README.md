@@ -1,0 +1,2 @@
+# Veto
+Veto bot
